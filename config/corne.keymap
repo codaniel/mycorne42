@@ -1,0 +1,21 @@
+/ {
+  keymap {
+    compatible = "zmk,keymap";
+
+    default_layer {
+      bindings = <
+        /* Row 1 */
+        &trans &kp Q   &kp W   &kp E   &kp R   &kp T        &kp Z   &kp U   &kp I   &kp O   &kp P   &kp SS
+
+        /* Row 2 (Homerow Mods: a=shift, s=ctrl, d=opt, f=cmd | j=cmd, k=opt, l=ctrl, ö=shift) */
+        &trans &mt LSHIFT A  &mt LCTRL S  &mt LALT D  &mt LGUI F  &kp G     &kp H   &mt RGUI J  &mt RALT K  &mt RCTRL L  &mt RSHIFT OE  &kp AE
+
+        /* Row 3 */
+        &trans &kp Y   &kp X   &kp C   &kp V   &kp B        &kp N   &kp M   &kp COMMA &kp DOT &kp MINUS &kp UE
+
+        /* Thumbs (inner left = Space, inner right = Enter) */
+                       &trans &kp SPACE &trans              &kp ENTER &trans &trans
+      >;
+    };
+  };
+};
